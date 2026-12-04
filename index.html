@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>JS Interno</title>
+</head>
+<body>
+
+    <h1 id="texto">Olá! Isto é HTML.</h1>
+    <button onclick="mudar()">Clicar aqui</button>
+
+    <script>
+        // Mensagem inicial
+        alert("Bem-vindo! (JS Interno)");
+
+        // O que o JS faz ao clicar no botão
+        function mudar() {
+            document.getElementById("texto").textContent = "O JavaScript mudou este texto!";
+        }
+    </script>
+
+</body>
+</html>
